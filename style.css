@@ -298,3 +298,7 @@ html[lang=ar] .manager-heading>span{letter-spacing:0;font-family:Cairo,sans-seri
 @media(max-width:420px){
  html[lang=ar] .hero-art.responsive-art{left:-1%;right:60%}
 }
+.company-label{display:inline-block;max-width:100%;padding:4px 10px;margin:0 0 10px;border:1px solid #d9b85c80;border-radius:7px;background:#00294c88;color:#ffe299;font-size:12px;font-weight:700;line-height:1.5;letter-spacing:.1px}
+@media(max-width:780px){.company-label{font-size:11px;line-height:1.4;padding:4px 8px;margin-bottom:10px}.hero,.hero-grid{height:380px}}
+@media(max-width:570px){.company-label{font-size:10px;padding:4px 7px}.hero,.hero-grid{height:390px}}
+@media(max-width:420px){.company-label{font-size:10px}.hero,.hero-grid{height:415px}}

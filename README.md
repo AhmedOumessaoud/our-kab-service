@@ -5,7 +5,7 @@ Site statique : index.html, style.css, script.js et images/. Déployable à la r
 ## Éléments réels manquants
 - Logo original OUR KAB SERVICE : nom affiché en texte en attendant ; favicon provisoire.
 - Fiche Google Business et avis authentiques : section masquée, aucune note ni témoignage inventé.
-- Photos réelles de l’agence : aucune photo générée présentée comme le bureau. La photo de Vienne dans À propos est illustrative.
+- Photos réelles de la société : aucune photo générée présentée comme le bureau. La photo de Vienne dans À propos est illustrative.
 - Domaine définitif pour compléter les URL absolues Open Graph et canonique après déploiement.
 
 ## Visuels à valider
@@ -28,7 +28,7 @@ Header avec logo OUR KAB SERVICE, titre arabe sur trois lignes, composition ? ga
 Texte du hero agrandi, titres avec séparateurs alignés, services et étapes sur deux colonnes, cartes de contact pleine largeur, FAQ pleine largeur, icônes SVG normalisées (dimensions, épaisseur et alignement), champs à 16 px, carte intégrée à 100 % de son cadre. Les destinations passent en cartes horizontales sous 390 px. Contrôles DOM AR/FR et boutons de réservation réussis ; rendu visuel final à contrôler dans Chrome.
 
 ## Dernière référence mobile
-Composition mobile (jusqu’à 780 px) alignée sur « Our Kab Service Visa Schengen Landing Page » : sélecteur AR/FR, hero avec surlignage jaune, trois destinations, cinq cartes illustrées (3 + 2), boutons verts, quatre étapes, confiance, panneau Google et contact compact avec adresse et carte. Les sections agence et FAQ restent accessibles sur grand écran. Aucun avis ni chiffre Google inventé ; panneau de localisation affiché à leur place. Aucun réseau social ajouté sans lien réel. Illustration de conseiller générée avec Imagegen intégré : portrait professionnel en costume bleu, fond alpha transparent, sans texte ni logo ; fichier images/consultant.webp. Tests DOM AR/FR, préremplissage des cinq services, ressources et ordre des sections réussis.
+Composition mobile (jusqu’à 780 px) alignée sur « Our Kab Service Visa Schengen Landing Page » : sélecteur AR/FR, hero avec surlignage jaune, trois destinations, cinq cartes illustrées (3 + 2), boutons verts, quatre étapes, confiance, panneau Google et contact compact avec adresse et carte. Les sections société et FAQ restent accessibles sur grand écran. Aucun avis ni chiffre Google inventé ; panneau de localisation affiché à leur place. Aucun réseau social ajouté sans lien réel. Illustration de conseiller générée avec Imagegen intégré : portrait professionnel en costume bleu, fond alpha transparent, sans texte ni logo ; fichier images/consultant.webp. Tests DOM AR/FR, préremplissage des cinq services, ressources et ordre des sections réussis.
 
 ## Corrections après comparaison des captures client
 Conflit identifié : des règles françaises historiques imposaient 98 px au minimum aux descriptions de services. Leurs dimensions sont désormais automatiques, avec descriptions courtes et sauts de ligne contrôlés. Hero : zones texte/image séparées, titre sur trois lignes, position du collage corrigée. Police française Roboto, boutons et contenus des destinations resserrés. Vérifications : CSS analysable, textes courts AR/FR et réservation des cinq services validés. La correspondance visuelle exacte reste à confirmer sur une nouvelle capture mobile.
@@ -38,3 +38,5 @@ Hero : collage affiché intégralement en contain. Étapes : grille mobile 2×2,
 
 ## Visuel hero dédié au mobile
 Nouveau collage vertical généré avec Imagegen intégré : grand passeport marocain, document de voyage illustratif, cartes Paris/Helsinki et avion, fond alpha transparent. Prompt : composition verticale compacte 3:4, objets larges lisibles à 180 px, sans UI, sans arrière-plan ni données personnelles. Fichiers images/hero-mobile.webp et images/hero-mobile.png. La balise picture sélectionne le WebP mobile jusqu’à 780 px et conserve le visuel desktop au-delà. Transparence et références locales vérifiées.
+
+Identité : OUR KAB SERVICE est présentée comme une société de conseil et d’accompagnement (AR/FR), avec mention visible dans le hero et terminologie harmonisée dans les textes.
