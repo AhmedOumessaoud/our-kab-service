@@ -286,3 +286,15 @@ html[lang=fr] body{font-family:Roboto,Arial,sans-serif}
 html[lang=ar] .manager-heading>span{letter-spacing:0;font-family:Cairo,sans-serif}html[lang=ar] .manager-heading h2,html[lang=ar] .manager-identity h3,html[lang=ar] .manager-identity>p,html[lang=ar] .manager-quote p,html[lang=ar] .manager-contact span{font-family:Cairo,sans-serif;font-style:normal}
 @media(max-width:570px){.manager-section{padding:37px 0 43px}.manager-heading{margin-bottom:25px}.manager-heading>span{font-size:13px;letter-spacing:3px;gap:15px}.manager-heading>span:before,.manager-heading>span:after{width:39px}.manager-heading h2{font-size:34px;margin-top:17px}.manager-heading h2:after{width:70px;margin-top:18px}.manager-card{padding:24px 21px;border-radius:25px}.manager-profile{gap:17px}.manager-monogram{width:89px;height:89px;flex-basis:89px;border-width:3px;font-size:39px}.manager-identity{padding-inline-start:16px}.manager-identity h3{font-size:25px;line-height:1.15;margin-bottom:7px}.manager-identity>p{font-size:16px;line-height:1.4}.manager-quote{margin:24px 0 26px}.manager-quote-mark{font-size:89px;height:62px}.manager-quote p{font-size:25px;line-height:1.45}.manager-contact{min-height:70px;border-radius:17px;padding:13px 15px;gap:15px}.manager-contact img{width:36px;height:36px}.manager-contact span{font-size:23px;padding-inline-start:16px}html[lang=ar] .manager-identity h3{font-size:22px}html[lang=ar] .manager-quote p{font-size:22px}html[lang=ar] .manager-contact span{font-size:19px}}
 @media(max-width:360px){.manager-card{padding:22px 17px}.manager-profile{gap:12px}.manager-monogram{width:72px;height:72px;flex-basis:72px;font-size:31px}.manager-identity{padding-inline-start:12px}.manager-identity h3{font-size:22px}.manager-identity>p{font-size:14px}.manager-heading h2{font-size:30px}.manager-quote p{font-size:23px}.manager-contact{gap:11px}.manager-contact span{font-size:20px;padding-inline-start:12px}}
+/* Arabic mobile hero: copy on the right, artwork on the left. */
+@media(max-width:780px){
+ html[lang=ar] .hero-copy{margin-left:auto;margin-right:0;text-align:right;direction:rtl}
+ html[lang=ar] .hero-art.responsive-art{left:0;right:57%}
+ html[lang=ar] .hero-actions{justify-content:flex-start;direction:rtl}
+}
+@media(max-width:570px){
+ html[lang=ar] .hero-art.responsive-art{left:-1%;right:58%}
+}
+@media(max-width:420px){
+ html[lang=ar] .hero-art.responsive-art{left:-1%;right:60%}
+}
