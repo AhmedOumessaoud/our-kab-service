@@ -307,3 +307,20 @@ html[lang=ar] .manager-heading>span{letter-spacing:0;font-family:Cairo,sans-seri
 .manager-monogram img{display:block;width:100%;height:100%;object-fit:contain}
 @media(max-width:570px){.manager-monogram{padding:8px}}
 @media(max-width:360px){.manager-monogram{padding:6px}}
+/* Keep the FAQ accessible on mobile, including every question. */
+@media(max-width:780px){
+ #faq.faq-section{display:block;padding-block:30px;scroll-margin-top:78px}
+ #faq .section-heading{margin-bottom:20px}
+ #faq .section-heading h2{font-size:clamp(23px,4vw,30px);line-height:1.4;gap:12px}
+ #faq .section-heading h2:before,#faq .section-heading h2:after{width:30px;flex-basis:30px}
+ #faq .faq-layout{display:flex;flex-direction:column;gap:18px}
+ #faq .faq-aside{display:block;width:100%;padding:0}
+ #faq .faq-aside img{height:155px;max-height:none;width:100%;object-fit:contain;margin:auto}
+ #faq #faq-list{width:100%;min-width:0}
+ #faq-list details,#faq-list details:nth-child(n+5){display:block;margin-bottom:11px;border-radius:15px}
+ #faq summary{font-size:15px;line-height:1.65;padding:15px;gap:14px;align-items:flex-start;min-height:52px}
+ #faq summary:after{flex:0 0 18px;font-size:22px;line-height:1.4}
+ #faq details p{font-size:14px;line-height:1.85;padding:0 15px 17px;color:#506780}
+ #faq #faq-more{display:none}
+ #navigation a[href="#faq"]{display:block}
+}
